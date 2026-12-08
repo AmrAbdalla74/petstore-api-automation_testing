@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PetSuite">
+
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager" />
+    </listeners>
+
+    <test name="PetTests">
+        <classes>
+            <class name="api.test.userTests"/>
+            <class name="api.test.userNegativeTests"/>
+            <class name="api.test.petTests"/>
+            <class name="api.test.petNegativeTests"/>
+            <class name="api.test.storeTests"/>
+            <class name="api.test.storeNegativeTests"/>
+            <class name="api.test.DDTests"/>
+        </classes>
+    </test>
+
+</suite>

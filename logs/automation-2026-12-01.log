@@ -1,0 +1,63 @@
+2026-11-19 15:21:42 [main] INFO  api.test.userTests - Creating user: eddie.hickle
+2026-11-19 15:21:45 [main] INFO  api.test.userTests - Status code: 200
+2026-11-19 15:21:45 [main] INFO  api.test.userTests - Reading user: eddie.hickle
+2026-11-19 15:21:49 [main] INFO  api.test.userTests - Updating user: forrest.block
+2026-11-19 15:21:51 [main] INFO  api.test.userTests - Deleting user: eddie.hickle
+2026-11-26 17:26:46 [main] INFO  api.test.userTests - Creating user: burl.ferry
+2026-11-26 17:26:52 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 17:26:52 [main] INFO  api.test.userTests - Reading user: burl.ferry
+2026-11-26 17:26:59 [main] INFO  api.test.userTests - Updating user: burl.ferry
+2026-11-26 17:27:00 [main] INFO  api.test.userTests - Deleting user: burl.ferry
+2026-11-26 18:18:14 [main] INFO  api.test.userNegativeTests - Reading non-existing user: 
+2026-11-26 18:18:19 [main] INFO  api.test.userNegativeTests - Deleting non-existing user: user_that_does_not_exist_98765
+2026-11-26 18:36:58 [main] INFO  api.test.userTests - Creating user: johana.fahey
+2026-11-26 18:37:01 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 18:37:02 [main] INFO  api.test.userTests - Reading user: johana.fahey
+2026-11-26 18:37:04 [main] INFO  api.test.userTests - Updating user: johana.fahey
+2026-11-26 18:37:05 [main] INFO  api.test.userTests - Deleting user: johana.fahey
+2026-11-26 18:37:58 [main] INFO  api.test.userTests - Creating user: ludivina.abshire
+2026-11-26 18:38:00 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 18:38:01 [main] INFO  api.test.userTests - Reading user: ludivina.abshire
+2026-11-26 18:38:03 [main] INFO  api.test.userTests - Updating user: ludivina.abshire
+2026-11-26 18:38:03 [main] INFO  api.test.userTests - Deleting user: ludivina.abshire
+2026-11-26 18:42:00 [main] INFO  api.test.userTests - Creating user: adrien.swift
+2026-11-26 18:42:03 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 18:42:05 [main] INFO  api.test.userTests - Reading user: adrien.swift
+2026-11-26 18:42:06 [main] INFO  api.test.userTests - Updating user: adrien.swift
+2026-11-26 18:42:07 [main] INFO  api.test.userTests - Deleting user: adrien.swift
+2026-11-26 18:42:36 [main] INFO  api.test.userTests - Creating user: eloise.dibbert
+2026-11-26 18:42:38 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 18:42:39 [main] INFO  api.test.userTests - Reading user: eloise.dibbert
+2026-11-26 18:42:41 [main] INFO  api.test.userTests - Updating user: eloise.dibbert
+2026-11-26 18:42:42 [main] INFO  api.test.userTests - Deleting user: eloise.dibbert
+2026-11-26 18:43:29 [main] INFO  api.test.userTests - Reading user: silvia.koch
+2026-11-26 18:43:48 [main] INFO  api.test.userTests - Creating user: jewell.beahan
+2026-11-26 18:43:50 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 18:43:51 [main] INFO  api.test.userTests - Reading user: jewell.beahan
+2026-11-26 18:43:53 [main] INFO  api.test.userTests - Updating user: jewell.beahan
+2026-11-26 18:43:54 [main] INFO  api.test.userTests - Deleting user: jewell.beahan
+2026-11-26 19:13:41 [main] INFO  api.test.userTests - Creating user: rudolf.hudson
+2026-11-26 19:13:44 [main] INFO  api.test.userTests - Status code: 200
+2026-11-26 19:13:46 [main] INFO  api.test.userTests - Reading user: rudolf.hudson
+2026-11-26 19:13:47 [main] INFO  api.test.userTests - Updating user: rudolf.hudson
+2026-11-26 19:13:48 [main] INFO  api.test.userTests - Deleting user: rudolf.hudson
+2026-11-27 04:19:44 [main] INFO  api.test.userTests - Creating user: shaneka.kuhn
+2026-11-27 04:19:48 [main] INFO  api.test.userTests - Status code: 200
+2026-11-27 04:19:51 [main] INFO  api.test.userTests - Reading user: shaneka.kuhn
+2026-11-27 04:19:53 [main] INFO  api.test.userTests - Updating user: shaneka.kuhn
+2026-11-27 04:19:54 [main] INFO  api.test.userTests - Deleting user: shaneka.kuhn
+2026-12-01 20:37:40 [main] INFO  api.test.petTests - Creating Pet : bat
+2026-12-01 20:37:48 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-01 20:37:50 [main] INFO  api.test.petTests - Reading Pet : bat
+2026-12-01 20:37:56 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-01 20:37:56 [main] INFO  api.test.petTests - Update Pet : bat
+2026-12-01 20:37:56 [main] INFO  api.test.petTests - Update Pet : 701472
+2026-12-01 20:38:04 [main] INFO  api.test.petTests - Deleting Pet : 701472
+2026-12-01 20:38:07 [main] INFO  api.test.petTests - Reading deleted Pet : 701472
+2026-12-01 20:41:05 [main] INFO  api.test.petTests - Creating Pet : eel
+2026-12-01 20:41:09 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-01 20:41:11 [main] INFO  api.test.petTests - Reading Pet : eel
+2026-12-01 20:41:12 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-01 20:41:12 [main] INFO  api.test.petTests - Update Pet : eel
+2026-12-01 20:41:12 [main] INFO  api.test.petTests - Update Pet : 616540
+2026-12-01 20:41:14 [main] INFO  api.test.petTests - Deleting Pet : 616540

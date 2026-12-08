@@ -1,0 +1,64 @@
+2026-12-06 19:35:07 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 19:35:07 [main] INFO  api.test.petTests - Finding pets by status : available
+2026-12-06 19:35:08 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 19:35:09 [main] INFO  api.test.petTests - Uploading image for Pet : 146579
+2026-12-06 19:35:11 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 19:35:11 [main] INFO  api.test.petTests - Update Pet : 146579
+2026-12-06 19:35:19 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 19:35:21 [main] INFO  api.test.petTests - Deleting Pet : 146579
+2026-12-06 19:35:23 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 19:35:23 [main] INFO  api.test.petTests - Reading deleted Pet : 146579
+2026-12-06 19:35:24 [main] INFO  api.test.petTests - Status Code : 404
+2026-12-06 19:35:24 [main] INFO  api.test.petNegativeTests - Delete non existing pet : 999999998
+2026-12-06 19:35:26 [main] INFO  api.test.petNegativeTests - Reading non existing pet : 999999998
+2026-12-06 19:35:28 [main] INFO  api.test.storeTests - Reading store inventory
+2026-12-06 19:35:30 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 19:35:30 [main] INFO  api.test.storeTests - Creating Order : 731909
+2026-12-06 19:35:35 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 19:35:35 [main] INFO  api.test.storeTests - Reading Order : 731909
+2026-12-06 19:35:37 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 19:35:37 [main] INFO  api.test.storeTests - Deleting Order : 731909
+2026-12-06 19:35:53 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 19:35:53 [main] INFO  api.test.storeTests - Reading Deleted Order : 731909
+2026-12-06 19:35:55 [main] INFO  api.test.storeTests - Status Code : 404
+2026-12-06 19:35:58 [main] INFO  api.test.DDTests - Creating user: testuser1
+2026-12-06 19:36:09 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 19:36:09 [main] INFO  api.test.DDTests - Creating user: testuser2
+2026-12-06 19:36:12 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 19:36:12 [main] INFO  api.test.DDTests - Creating user: testuser3
+2026-12-06 19:36:13 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 19:36:14 [main] INFO  api.test.DDTests - Deleting user: testuser1
+2026-12-06 19:36:18 [main] INFO  api.test.DDTests - Deleting user: testuser2
+2026-12-06 19:36:20 [main] INFO  api.test.DDTests - Deleting user: testuser3
+2026-12-06 20:09:35 [main] INFO  api.test.userTests - Creating user: lydia.nicolas
+2026-12-06 20:09:39 [main] INFO  api.test.userTests - Status code: 200
+2026-12-06 20:09:42 [main] INFO  api.test.userTests - Reading user: lydia.nicolas
+2026-12-06 20:09:43 [main] INFO  api.test.userTests - Updating user: lydia.nicolas
+2026-12-06 20:09:44 [main] INFO  api.test.userTests - Deleting user: lydia.nicolas
+2026-12-06 20:09:46 [main] INFO  api.test.userNegativeTests - Reading non-existing user: 
+2026-12-06 20:09:48 [main] INFO  api.test.userNegativeTests - Deleting non-existing user: user_that_does_not_exist_98765
+2026-12-06 20:09:49 [main] INFO  api.test.petTests - Creating Pet : scorpion
+2026-12-06 20:09:50 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:09:50 [main] INFO  api.test.petTests - Reading Pet : scorpion
+2026-12-06 20:09:53 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:09:53 [main] INFO  api.test.petTests - Finding pets by status : available
+2026-12-06 20:09:54 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:09:56 [main] INFO  api.test.petTests - Uploading image for Pet : 499549
+2026-12-06 20:09:57 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:09:57 [main] INFO  api.test.petTests - Update Pet : 499549
+2026-12-06 20:09:58 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:10:00 [main] INFO  api.test.petTests - Deleting Pet : 499549
+2026-12-06 20:10:01 [main] INFO  api.test.petTests - Status Code : 200
+2026-12-06 20:10:01 [main] INFO  api.test.petTests - Reading deleted Pet : 499549
+2026-12-06 20:10:02 [main] INFO  api.test.petTests - Status Code : 404
+2026-12-06 20:10:02 [main] INFO  api.test.petNegativeTests - Delete non existing pet : 999999998
+2026-12-06 20:10:03 [main] INFO  api.test.petNegativeTests - Reading non existing pet : 999999998
+2026-12-06 20:10:04 [main] INFO  api.test.storeTests - Reading store inventory
+2026-12-06 20:10:05 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 20:10:05 [main] INFO  api.test.storeTests - Creating Order : 649353
+2026-12-06 20:10:06 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 20:10:06 [main] INFO  api.test.storeTests - Reading Order : 649353
+2026-12-06 20:10:07 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 20:10:08 [main] INFO  api.test.storeTests - Deleting Order : 649353
+2026-12-06 20:10:09 [main] INFO  api.test.storeTests - Status Code : 200
+2026-12-06 20:10:09 [main] INFO  api.test.storeTests - Reading Deleted Order : 649353

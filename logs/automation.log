@@ -1,0 +1,14 @@
+2026-12-06 20:10:10 [main] INFO  api.test.storeTests - Status Code : 404
+2026-12-06 20:10:10 [main] INFO  api.test.storeNegativeTests - Deleting non existing order : 999999998
+2026-12-06 20:10:11 [main] INFO  api.test.storeNegativeTests - Status Code : 404
+2026-12-06 20:10:11 [main] INFO  api.test.storeNegativeTests - Reading non existing order : 999999998
+2026-12-06 20:10:11 [main] INFO  api.test.storeNegativeTests - Status Code : 404
+2026-12-06 20:10:15 [main] INFO  api.test.DDTests - Creating user: testuser1
+2026-12-06 20:10:16 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 20:10:16 [main] INFO  api.test.DDTests - Creating user: testuser2
+2026-12-06 20:10:17 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 20:10:17 [main] INFO  api.test.DDTests - Creating user: testuser3
+2026-12-06 20:10:18 [main] INFO  api.test.DDTests - Status code: 200
+2026-12-06 20:10:18 [main] INFO  api.test.DDTests - Deleting user: testuser1
+2026-12-06 20:10:19 [main] INFO  api.test.DDTests - Deleting user: testuser2
+2026-12-06 20:10:20 [main] INFO  api.test.DDTests - Deleting user: testuser3
